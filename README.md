@@ -1,4 +1,4 @@
-Hi, I’m Tim. Here’s what I’m building.
+Hi, I’m Tim. Here’s what I’m building. [Browse my repositories](https://github.com/Tmzpanda?tab=repositories).
 
 |   | Project | For humans |
 |---|---|---|
