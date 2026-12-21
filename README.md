@@ -1,6 +1,6 @@
-Hi, I’m Tim. [Browse my repositories](https://github.com/Tmzpanda?tab=repositories).
+Hi, I’m Tim. Here’re what I’m building: 
 
-*Layout preview with projects from [Guo Yu’s profile](https://github.com/guo-yu).*
+
 
 |   | For humans | What it does |
 |:---:|:---|:---|
