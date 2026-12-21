@@ -1,16 +1,13 @@
-## Hi there 👋
+These are what I'm building: 这些是我正在做的产品：
 
-<!--
-**Tmzpanda/Tmzpanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+|  |  | for humans |
+| --- | --- | --- |
 
-Here are some ideas to get you started:
+|  |  | for agents |
+| --- | --- | --- |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Closing the gap between AI capability and real-world adoption.
+>
+> 弥补 AI capability 与现实 adoption 之间的 gap。
+
+📍 San Francisco Bay Area
